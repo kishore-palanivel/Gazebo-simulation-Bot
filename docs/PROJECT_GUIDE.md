@@ -12,7 +12,7 @@ This guide describes the ROS 2 Humble ground-robot project, how to build and run
 - `results/`: saved maps, mission metadata, paths, trajectories and events from local runs.
 - Top-level responsibility folders such as `navigation/`, `path_planning/`, and `mecanum_controller/`: short module guides; canonical executable code remains under `src/`.
 
-Build outputs (`build/`, `install/`, `log/`) are generated locally by colcon. Raw ROS bag telemetry is retained locally but not versioned in this public repository: the available runs produce several gigabytes of bags, and GitHub has a 100 MB hard limit for an individual ordinary Git file. The checked-in reports and results provide the compact, reviewable evidence. Ubuntu/ROS/Gazebo packages are installed on the target machine rather than copied into this source repository.
+Build outputs (`build/`, `install/`, `log/`) are generated locally by colcon. The local workspace snapshot also contains roughly 7,778 non-build files and 4.92 GB of run artifacts. This GitHub repository currently contains the 239 selected source, setup, result and evidence files (about 3.3 MB), not a byte-for-byte mirror. Most raw ROS bags and intermediate logs remain local; 80 bag files alone account for several gigabytes, and eight individual bags exceed GitHub's 100 MB hard limit for ordinary Git files. The checked-in results and reports provide compact, reviewable evidence. Full raw-telemetry publishing would need Git LFS or external artifact storage with enough quota. Ubuntu/ROS/Gazebo packages are installed on the target machine rather than copied into this source repository.
 
 ## System overview
 
