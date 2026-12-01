@@ -1,0 +1,13 @@
+{
+  "source": "Gazebo truth evaluation only; never fed to mission",
+  "state": "ERROR",
+  "truth_received": true,
+  "contact_sensor_received": true,
+  "collisions": 0,
+  "reachable_coverage_percent": 29.99669093315685,
+  "coverage_resolution_m": 0.1,
+  "coverage_alignment": "initial HOME translation; default zero spawn yaw",
+  "ground_truth_home_error_m": 6.401283192537463,
+  "ground_truth_exploration_distance_m": 7.869406158343292,
+  "ground_truth_return_distance_m": 0.0
+}

@@ -1,0 +1,329 @@
+[
+  {
+    "wall_s": 0.01952324699999508,
+    "state": "SENSOR_CHECK",
+    "event": "start"
+  },
+  {
+    "wall_s": 5.300062354000033,
+    "state": "EXPLORATION",
+    "event": "ready"
+  },
+  {
+    "wall_s": 5.335978952000005,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 1,
+    "reason": "frontier_selected",
+    "goal_world": [
+      -0.24814207199395244,
+      0.21113215652598882
+    ],
+    "map_revision": 1,
+    "route": [
+      [
+        -0.24814207199395244,
+        0.21113215652598882
+      ]
+    ]
+  },
+  {
+    "wall_s": 5.2991659310000045,
+    "state": "EXPLORATION",
+    "event": "goal_selected",
+    "goal_id": 1,
+    "world": [
+      -0.24814207199395244,
+      0.21113215652598882
+    ],
+    "score": -0.6453117570260447
+  },
+  {
+    "wall_s": 9.387019578000036,
+    "state": "EXPLORATION",
+    "event": "goal_reached",
+    "goal_id": 1,
+    "world": [
+      -0.24814207199395244,
+      0.21113215652598882
+    ]
+  },
+  {
+    "wall_s": 10.445668548000071,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 2,
+    "reason": "frontier_selected",
+    "goal_world": [
+      0.0018579317313378585,
+      0.1111321550358727
+    ],
+    "map_revision": 6,
+    "route": [
+      [
+        0.0018579317313378585,
+        0.1111321550358727
+      ]
+    ]
+  },
+  {
+    "wall_s": 10.434155525000051,
+    "state": "EXPLORATION",
+    "event": "goal_selected",
+    "goal_id": 2,
+    "world": [
+      0.0018579317313378585,
+      0.1111321550358727
+    ],
+    "score": -0.6613542592650887
+  },
+  {
+    "wall_s": 14.474782431999984,
+    "state": "EXPLORATION",
+    "event": "goal_reached",
+    "goal_id": 2,
+    "world": [
+      0.0018579317313378585,
+      0.1111321550358727
+    ]
+  },
+  {
+    "wall_s": 15.574142970000025,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 3,
+    "reason": "frontier_selected",
+    "goal_world": [
+      2.751857972709531,
+      -0.09700475958174004
+    ],
+    "map_revision": 12,
+    "route": [
+      [
+        2.751857972709531,
+        -0.09700475958174004
+      ]
+    ]
+  },
+  {
+    "wall_s": 15.522777165999969,
+    "state": "EXPLORATION",
+    "event": "goal_selected",
+    "goal_id": 3,
+    "world": [
+      2.751857972709531,
+      -0.09700475958174004
+    ],
+    "score": 1.3314795174966405
+  },
+  {
+    "wall_s": 22.962865584000042,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 4,
+    "reason": "same_committed_frontier",
+    "goal_world": [
+      2.751857972709531,
+      -0.09700475958174004
+    ],
+    "map_revision": 19,
+    "route": [
+      [
+        2.751857972709531,
+        -0.09700475958174004
+      ]
+    ]
+  },
+  {
+    "wall_s": 26.359437264000007,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 5,
+    "reason": "same_committed_frontier",
+    "goal_world": [
+      2.751857972709531,
+      -0.09700475958174004
+    ],
+    "map_revision": 22,
+    "route": [
+      [
+        2.751857972709531,
+        -0.09700475958174004
+      ]
+    ]
+  },
+  {
+    "wall_s": 29.754357999000035,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 6,
+    "reason": "same_committed_frontier",
+    "goal_world": [
+      2.751857972709531,
+      -0.09700475958174004
+    ],
+    "map_revision": 26,
+    "route": [
+      [
+        2.751857972709531,
+        -0.09700475958174004
+      ]
+    ]
+  },
+  {
+    "wall_s": 33.14823562699996,
+    "state": "EXPLORATION",
+    "event": "goal_reached",
+    "goal_id": 3,
+    "world": [
+      2.751857972709531,
+      -0.09700475958174004
+    ]
+  },
+  {
+    "wall_s": 34.22054712600004,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 7,
+    "reason": "frontier_selected",
+    "goal_world": [
+      3.3518579816502276,
+      0.044819507923438695
+    ],
+    "map_revision": 30,
+    "route": [
+      [
+        3.3518579816502276,
+        0.044819507923438695
+      ]
+    ]
+  },
+  {
+    "wall_s": 34.19761400599998,
+    "state": "EXPLORATION",
+    "event": "goal_selected",
+    "goal_id": 4,
+    "world": [
+      3.3518579816502276,
+      0.044819507923438695
+    ],
+    "score": 1.7765791001268068
+  },
+  {
+    "wall_s": 38.24387218800007,
+    "state": "EXPLORATION",
+    "event": "goal_reached",
+    "goal_id": 4,
+    "world": [
+      3.3518579816502276,
+      0.044819507923438695
+    ]
+  },
+  {
+    "wall_s": 39.31942406300004,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 8,
+    "reason": "frontier_selected",
+    "goal_world": [
+      5.201858009217376,
+      0.044819507923438695
+    ],
+    "map_revision": 35,
+    "route": [
+      [
+        5.201858009217376,
+        0.044819507923438695
+      ]
+    ]
+  },
+  {
+    "wall_s": 39.292861738000056,
+    "state": "EXPLORATION",
+    "event": "goal_selected",
+    "goal_id": 5,
+    "world": [
+      5.201858009217376,
+      0.044819507923438695
+    ],
+    "score": 2.380889005986299
+  },
+  {
+    "wall_s": 50.245663603000025,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 9,
+    "reason": "same_committed_frontier",
+    "goal_world": [
+      5.201858009217376,
+      0.044819507923438695
+    ],
+    "map_revision": 46,
+    "route": [
+      [
+        5.201858009217376,
+        0.044819507923438695
+      ]
+    ]
+  },
+  {
+    "wall_s": 51.90957103400001,
+    "state": "EXPLORATION",
+    "event": "goal_reached",
+    "goal_id": 5,
+    "world": [
+      5.201858009217376,
+      0.044819507923438695
+    ]
+  },
+  {
+    "wall_s": 52.94265950300007,
+    "state": "EXPLORATION",
+    "event": "route_planned",
+    "plan_id": 10,
+    "reason": "frontier_selected",
+    "goal_world": [
+      6.051858021883363,
+      0.6448195168641354
+    ],
+    "map_revision": 49,
+    "route": [
+      [
+        5.651858015922898,
+        0.24481951090367093
+      ],
+      [
+        5.701858016667956,
+        0.294819511648729
+      ],
+      [
+        5.7518580174130145,
+        0.34481951239378705
+      ],
+      [
+        5.801858018158073,
+        0.3948195131388451
+      ],
+      [
+        6.051858021883363,
+        0.6448195168641354
+      ]
+    ]
+  },
+  {
+    "wall_s": 52.92092708400003,
+    "state": "EXPLORATION",
+    "event": "goal_selected",
+    "goal_id": 6,
+    "world": [
+      6.051858021883363,
+      0.6448195168641354
+    ],
+    "score": 0.9097522016681164
+  },
+  {
+    "wall_s": 55.34365500299998,
+    "state": "ERROR",
+    "event": "failure"
+  }
+]

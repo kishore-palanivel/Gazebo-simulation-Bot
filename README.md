@@ -9,6 +9,10 @@ campaign report](reports/live_campaign/20261201_152545/REPORT.md), [root-cause
 report](reports/live_development/ROOT_CAUSE.md), and
 [implementation status](docs/IMPLEMENTATION_STATUS.md).
 
+For a detailed project walkthrough with an architecture diagram, mission flow,
+ROS interfaces, RViz2 image, validation evidence and setup instructions, see
+the [project guide](docs/PROJECT_GUIDE.md).
+
 Independent ROS 2 Humble ground-robot workspace adapted from the existing NIDAR AirMouse implementation. The original workspace is never needed at runtime. Physical motor output is disabled; every numeric robot/sensor default belongs to an explicitly named simulation fixture, not to your unspecified hardware.
 
 The Gazebo model uses planar holonomic actuation and rectangular collision geometry; it does not model mecanum roller contact, slip or the physical motor driver. No physical motors were enabled and the Intel UP Squared board has not been commissioned. Read [deployment commands](docs/DEPLOYMENT.md), [architecture and safety](docs/ARCHITECTURE.md), [hardware requirements](docs/HARDWARE.md), and the older fixture-only [validation report](reports/VALIDATION.md) for evidence boundaries.
@@ -47,7 +51,7 @@ mecanum_bot_navigation/
   tools/ maze_gen/ docs/ reports/ results/
 ```
 
-Canonical source is under `src/`; top-level responsibility directories link to its modules rather than maintaining duplicate implementations. The published evidence includes machine-readable JSON, CSV, logs and performance plots. Maps and trajectories are saved per mission under `results/<timestamp>/`; fixture trajectories are in `reports/offline/*.json`.
+Canonical source is under `src/`; top-level responsibility directories link to its modules rather than maintaining duplicate implementations. Reports include machine-readable JSON, CSV, logs and performance plots. Saved local maps, paths and mission records are in `results/`; fixture trajectories are in `reports/offline/*.json`.
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD/src/mecanum_bot_navigation:$PYTHONPATH" \

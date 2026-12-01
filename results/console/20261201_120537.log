@@ -1,0 +1,750 @@
+[INFO] [launch]: All log files can be found below /home/kishore/mecanum_bot_navigation/reports/live_development/single_command_typed_probe/ros_logs/2026-12-01-12-05-37-899512-kishore-HP-Laptop-15s-fq5xxx-21613
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [21615]
+[INFO] [spawn_entity.py-2]: process started with pid [21617]
+[INFO] [static_transform_publisher-3]: process started with pid [21619]
+[INFO] [lidar_interface-4]: process started with pid [21621]
+[INFO] [rf2o_laser_odometry_node-5]: process started with pid [21623]
+[INFO] [async_slam_toolbox_node-6]: process started with pid [21625]
+[INFO] [command_guard-7]: process started with pid [21627]
+[INFO] [mecanum_controller-8]: process started with pid [21629]
+[INFO] [mission_evaluator-9]: process started with pid [21631]
+[INFO] [mission_modes-10]: process started with pid [21633]
+[static_transform_publisher-3] [INFO] [1796106938.218727756] [static_transform_publisher_QYfUK1rlv3waQipa]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.080000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'base_link' to 'laser_frame'
+[rf2o_laser_odometry_node-5] [INFO] [1796106938.244812030] [CLaserOdometry2DNode]: Initializing RF2O node...
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.287494989] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106938.333577237] [slam_toolbox]: Node using stack size 40000000
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.339010817] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.390223817] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.447615814] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.491367661] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.537231580] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106938.537737568] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-6] [INFO] [1796106938.539935553] [slam_toolbox]: CeresSolver: Using HuberLoss loss function.
+[async_slam_toolbox_node-6] [INFO] [1796106938.540432797] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.587228491] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.637280103] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.688819518] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.737309707] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.787637053] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.837326105] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.903655287] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.941416842] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106938.992244158] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.037629341] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.087959868] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.143718321] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.191274803] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.237297692] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.294166780] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.337325178] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.390540954] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.439337169] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.491918193] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.537319887] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.591552760] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.637348666] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.687289637] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.737233310] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.790577092] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.837257180] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.887233984] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.937228468] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106939.990913108] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.038983703] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.089466418] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.137373814] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.191930021] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.242701628] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.288580168] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.337321978] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.388578223] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.437315209] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.487734380] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.542592393] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.605022264] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.637289950] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.689509425] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.737269566] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.787796992] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.837731146] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.887880306] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.938517333] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[spawn_entity.py-2] [INFO] [1796106940.945129751] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1796106940.946270327] [spawn_entity]: Loading entity XML from file /tmp/mecanum_7m0dvzzk.sdf
+[spawn_entity.py-2] [INFO] [1796106940.947964781] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-2] [INFO] [1796106940.948944709] [spawn_entity]: Waiting for service /spawn_entity
+[rf2o_laser_odometry_node-5] [WARN] [1796106940.987570964] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[mission_modes-10] [INFO] [1796106940.999675907] [autonomous_mission]: Mission: SENSOR_CHECK; start
+[mission_modes-10] [WARN] [1796106941.013945550] [autonomous_mission]: Waiting for localization: "odom" passed to lookupTransform argument target_frame does not exist. 
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.037226403] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.087309756] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.137288135] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.187498346] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.237330076] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.287273417] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.337292708] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.387263754] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.437277952] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[spawn_entity.py-2] [INFO] [1796106941.463376627] [spawn_entity]: Calling service /spawn_entity
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.487254339] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.537231500] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.587337483] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.637333895] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.687249637] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.737240444] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.787261371] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.837242807] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[spawn_entity.py-2] [INFO] [1796106941.886056934] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [mecanum_bot]
+[rf2o_laser_odometry_node-5] [INFO] [1796106941.887415724] [CLaserOdometry2D]: Got first Laser Scan .... Configuring node
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.887781144] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796106941.919149896] [contact_reporter]: Publishing contact states to [/evaluation/contacts]
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.937319119] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106941.987280709] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.037775981] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[gzserver-1] [INFO] [1796106942.038226289] [planar_move_plugin]: Subscribed to [/sim/cmd_vel]
+[gzserver-1] [INFO] [1796106942.045164118] [planar_move_plugin]: Advertise odometry on [/evaluation/ground_truth]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 21617]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.087177881] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.137255586] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.191182307] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.191434776] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.000000 0.000000 0.000000]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.191506797] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.000000 0.000000 0.000000]
+[async_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.237199036] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.303486994] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.303729601] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001680 -0.002103 -0.001145]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.303799071] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001680 -0.002103 -0.001145]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.337222394] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.407283672] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.407522656] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000925 -0.001247 0.000236]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.407589125] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000925 -0.001247 0.000236]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.437230463] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.509803376] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.510053146] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001802 -0.002647 -0.002590]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.510337572] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001802 -0.002647 -0.002590]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.537249764] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.631801949] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.632063699] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001272 -0.003095 -0.001818]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.632233956] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001272 -0.003095 -0.001818]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.637255226] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.704958962] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.705229470] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001581 -0.002653 -0.005600]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.705282284] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001581 -0.002653 -0.005600]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.737220176] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.805800045] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.806043108] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001349 -0.003352 -0.002551]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.806143625] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001349 -0.003352 -0.002551]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.837244081] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.903008277] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.903260697] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.000926 -0.004275 -0.001638]
+[rf2o_laser_odometry_node-5] [INFO] [1796106942.903322236] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.000926 -0.004275 -0.001638]
+[rf2o_laser_odometry_node-5] [WARN] [1796106942.937267346] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.002922111] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.003177129] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001400 -0.003090 0.000900]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.003252995] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001400 -0.003090 0.000900]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.037327500] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.105367793] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.105585942] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.001388 -0.004257 0.002405]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.105624688] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.001388 -0.004257 0.002405]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.137249324] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.204881066] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.205094344] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002999 -0.004242 0.002059]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.205988675] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002999 -0.004242 0.002059]
+[mission_modes-10] [INFO] [1796106943.222929382] [autonomous_mission]: Mission: EXPLORATION; ready
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.237226867] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.304529692] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.304760326] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002900 -0.003839 0.004778]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.304800884] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002900 -0.003839 0.004778]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.337234880] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.403642199] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.403873674] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.003114 -0.003471 0.000452]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.403915090] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.003114 -0.003471 0.000452]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.437163045] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.504566753] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.504771594] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[-0.002116 -0.004618 0.009521]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.504828967] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[-0.002116 -0.004618 0.009521]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.537265647] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.605092305] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.605411488] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.002501 0.000467 0.049829]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.605479531] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.002501 0.000467 0.049829]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.637247130] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.708910666] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.709168911] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.006466 0.003093 0.077864]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.709249060] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.006466 0.003093 0.077864]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.737229123] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.805397516] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.805617559] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.020970 0.017041 0.136804]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.805691359] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.020970 0.017041 0.136804]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.837241701] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.902447410] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.902684557] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.033567 0.024769 0.169211]
+[rf2o_laser_odometry_node-5] [INFO] [1796106943.902763814] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.033567 0.024769 0.169211]
+[rf2o_laser_odometry_node-5] [WARN] [1796106943.937233789] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.001617496] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.001819660] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.048445 0.038596 0.197349]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.001871507] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.048445 0.038596 0.197349]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.037224459] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.104844622] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.105090136] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.078541 0.063101 0.247503]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.105147585] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.078541 0.063101 0.247503]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.137230464] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.203711551] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.203915714] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.094892 0.079026 0.277018]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.203957256] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.094892 0.079026 0.277018]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.237171837] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.303764943] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.303994291] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.129332 0.112694 0.343587]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.304047805] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.129332 0.112694 0.343587]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.337217206] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.402205773] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.402418423] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.145591 0.127538 0.378030]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.402487260] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.145591 0.127538 0.378030]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.437225161] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106944.455389132] [slam_toolbox]: Message Filter dropping message: frame 'laser_frame' at time 2.512 for reason 'discarding message because the queue is full'
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11471[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.232.84.147[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/home/kishore/mecanum_bot_navigation/install/mecanum_bot_navigation/share/mecanum_bot_navigation/worlds/acceptance_seed_101.world[0m[1;32m][0m[1;32m
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.504846060] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.505074668] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.172863 0.152830 0.437932]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.505153687] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.172863 0.152830 0.437932]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.537236220] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.608200897] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.608464652] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.186791 0.166806 0.460772]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.608506518] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.186791 0.166806 0.460772]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.637218283] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.704488043] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.704692308] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.205614 0.181739 0.493663]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.704748364] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.205614 0.181739 0.493663]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.737238524] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.803481865] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.803698804] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.213241 0.186204 0.504147]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.803767820] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.213241 0.186204 0.504147]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.837179230] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.905286225] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.905578202] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.215601 0.188356 0.509138]
+[rf2o_laser_odometry_node-5] [INFO] [1796106944.905649449] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.215601 0.188356 0.509138]
+[rf2o_laser_odometry_node-5] [WARN] [1796106944.937229309] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.006718417] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.006976311] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.216882 0.187949 0.506312]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.007019678] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.216882 0.187949 0.506312]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.037168545] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.106273225] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.106554053] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.214884 0.190885 0.507404]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.106597145] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.214884 0.190885 0.507404]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.137229332] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.203358310] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.203556274] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.214093 0.188309 0.509060]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.203612805] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.214093 0.188309 0.509060]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.237244879] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.302577944] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.302766928] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.213956 0.189502 0.510441]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.302822442] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.213956 0.189502 0.510441]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.337224346] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.405550055] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.405765277] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.214479 0.188259 0.511637]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.405869925] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.214479 0.188259 0.511637]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.437248454] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.502745200] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.502973674] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.213770 0.189418 0.507950]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.503060430] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.213770 0.189418 0.507950]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.537225908] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.604401302] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.604607508] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.215184 0.189701 0.511555]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.604663421] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.215184 0.189701 0.511555]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.637256075] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.703204028] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.703415669] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.213794 0.190606 0.508429]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.703475874] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.213794 0.190606 0.508429]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.737329999] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.804760389] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.804973220] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.214334 0.188435 0.507583]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.805030809] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.214334 0.188435 0.507583]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.837232359] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.905961762] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.906222675] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.215885 0.188566 0.506039]
+[rf2o_laser_odometry_node-5] [INFO] [1796106945.906265551] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.215885 0.188566 0.506039]
+[rf2o_laser_odometry_node-5] [WARN] [1796106945.937251081] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.005395786] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.005613710] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.216093 0.189629 0.514976]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.005674346] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.216093 0.189629 0.514976]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.037233405] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.102974035] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.103233799] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.216485 0.190406 0.529754]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.103315798] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.216485 0.190406 0.529754]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.137249341] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.204111336] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.204314319] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.213401 0.198282 0.575737]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.204377601] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.213401 0.198282 0.575737]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.237207950] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.303777604] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.303978228] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.211109 0.205845 0.601768]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.304038519] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.211109 0.205845 0.601768]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.337262859] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.402125378] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.402344077] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.202653 0.233053 0.663300]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.402418792] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.202653 0.233053 0.663300]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.437220752] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.502583520] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.502822111] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.197146 0.249002 0.692427]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.502953124] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.197146 0.249002 0.692427]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.537238348] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.606172952] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.606389095] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.187506 0.287325 0.751035]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.606424604] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.187506 0.287325 0.751035]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.637226805] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.705449152] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.705680155] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.183597 0.308052 0.782945]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.705725492] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.183597 0.308052 0.782945]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.737243887] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.805268165] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.805560309] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.173679 0.353833 0.854047]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.805619481] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.173679 0.353833 0.854047]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.837246169] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.905504309] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.905724066] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.170542 0.374808 0.891402]
+[rf2o_laser_odometry_node-5] [INFO] [1796106946.905758415] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.170542 0.374808 0.891402]
+[rf2o_laser_odometry_node-5] [WARN] [1796106946.937227741] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106946.959583324] [slam_toolbox]: Message Filter dropping message: frame 'laser_frame' at time 5.028 for reason 'discarding message because the queue is full'
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.001728381] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.001956229] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.160571 0.425191 0.963832]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.002008085] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.160571 0.425191 0.963832]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.037223419] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.103391402] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.103589290] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.156858 0.448532 1.001338]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.103643351] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.156858 0.448532 1.001338]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.137233889] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.204406442] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.204613989] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.149583 0.493064 1.074477]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.204654022] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.149583 0.493064 1.074477]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.237246177] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.304283981] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.304479168] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.143994 0.518683 1.112044]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.304531419] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.143994 0.518683 1.112044]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.337246676] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.402953246] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.403163468] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.140684 0.541852 1.148818]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.403218945] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.140684 0.541852 1.148818]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.437357562] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.505028752] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.505258921] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.133161 0.590177 1.220986]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.505325797] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.133161 0.590177 1.220986]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.537236777] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.603697761] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.603936810] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.128117 0.615920 1.254759]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.603994615] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.128117 0.615920 1.254759]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.637237467] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.703841126] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.704075697] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.117871 0.666393 1.320727]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.704160491] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.117871 0.666393 1.320727]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.737236354] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.803597430] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.803824410] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.113402 0.692674 1.349947]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.803922240] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.113402 0.692674 1.349947]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.837231775] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.905317737] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.905557501] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.104983 0.748061 1.402336]
+[rf2o_laser_odometry_node-5] [INFO] [1796106947.905628749] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.104983 0.748061 1.402336]
+[rf2o_laser_odometry_node-5] [WARN] [1796106947.937228238] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.001427926] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.001671724] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.102048 0.779127 1.424619]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.001743710] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.102048 0.779127 1.424619]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.037221184] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.103738618] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.103959658] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.095436 0.841233 1.459225]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.104025683] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.095436 0.841233 1.459225]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.137221470] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.202579694] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.202793896] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.094260 0.871196 1.472884]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.202854563] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.094260 0.871196 1.472884]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.237227407] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.301952295] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.302164967] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.091585 0.931769 1.493220]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.302222697] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.091585 0.931769 1.493220]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.337232108] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.404737117] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.404966511] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090795 0.962310 1.499308]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.405036923] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090795 0.962310 1.499308]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.437236453] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.504439456] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.504670976] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090850 1.020914 1.511214]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.504734034] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090850 1.020914 1.511214]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.537277063] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.616454708] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.616740089] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.091033 1.048417 1.515973]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.616791286] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.091033 1.048417 1.515973]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.637267277] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.704789080] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.705023884] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090972 1.092803 1.521232]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.705128884] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090972 1.092803 1.521232]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.737224450] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.804734426] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.805998944] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090823 1.113357 1.522776]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.806094745] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090823 1.113357 1.522776]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.837242464] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.903537601] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.903782042] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.091604 1.144584 1.524987]
+[rf2o_laser_odometry_node-5] [INFO] [1796106948.903861825] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.091604 1.144584 1.524987]
+[rf2o_laser_odometry_node-5] [WARN] [1796106948.937267473] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.004340568] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.005535794] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.092334 1.152886 1.522358]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.005643612] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.092334 1.152886 1.522358]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.037255528] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.107226240] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.107466066] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090631 1.155840 1.518940]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.107543666] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090631 1.155840 1.518940]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.137258155] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.203763535] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.203995645] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.092392 1.154613 1.518940]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.204064755] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.092392 1.154613 1.518940]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.237251928] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.304027657] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.304328229] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.092714 1.154528 1.520799]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.304406859] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.092714 1.154528 1.520799]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.337276235] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.404462988] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.404721221] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.091853 1.154844 1.519418]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.404797331] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.091853 1.154844 1.519418]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.437303304] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.511558067] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.511813586] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.092323 1.155125 1.517207]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.511891200] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.092323 1.155125 1.517207]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.538806093] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106949.582840904] [slam_toolbox]: Message Filter dropping message: frame 'laser_frame' at time 7.612 for reason 'discarding message because the queue is full'
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.613872112] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.614155466] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.093220 1.152453 1.518184]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.614233939] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.093220 1.152453 1.518184]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.637275140] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.708383196] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.708731880] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090281 1.153787 1.518672]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.708818844] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090281 1.153787 1.518672]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.737332590] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.806983312] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.807327150] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.091103 1.154783 1.518672]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.807502189] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.091103 1.154783 1.518672]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.837328233] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.907494401] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.907822520] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.089128 1.152213 1.521089]
+[rf2o_laser_odometry_node-5] [INFO] [1796106949.907895475] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.089128 1.152213 1.521089]
+[rf2o_laser_odometry_node-5] [WARN] [1796106949.937327003] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.004463927] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.004697939] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090118 1.154158 1.521089]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.004760208] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090118 1.154158 1.521089]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.037273260] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.104518355] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.104736461] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.090328 1.154888 1.519433]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.104799415] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.090328 1.154888 1.519433]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.137218290] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.203286487] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.203516668] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.092950 1.158506 1.495365]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.203583203] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.092950 1.158506 1.495365]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.237240534] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.303566623] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.303798037] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.096957 1.161427 1.479452]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.303870953] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.096957 1.161427 1.479452]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.337193329] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.404625942] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.404853153] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.103093 1.178228 1.440675]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.404961853] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.103093 1.178228 1.440675]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.437220273] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.507860052] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.508131203] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.107978 1.193690 1.419529]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.508216924] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.107978 1.193690 1.419529]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.537226621] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.606933310] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.607735240] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.121769 1.223985 1.379453]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.607858255] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.121769 1.223985 1.379453]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.637203162] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.704815330] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.705093724] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.131886 1.244591 1.361180]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.705167312] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.131886 1.244591 1.361180]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.737206226] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.805601100] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.805844741] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.143890 1.266701 1.341663]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.805958890] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.143890 1.266701 1.341663]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.837210248] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.902056792] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.902289815] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.169992 1.308121 1.293563]
+[rf2o_laser_odometry_node-5] [INFO] [1796106950.902346856] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.169992 1.308121 1.293563]
+[rf2o_laser_odometry_node-5] [WARN] [1796106950.937243604] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.004473082] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.004710773] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.182301 1.327135 1.267945]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.004763032] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.182301 1.327135 1.267945]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.037208929] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.101432216] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.101635037] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.206678 1.360311 1.222090]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.101688117] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.206678 1.360311 1.222090]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.137176664] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.202256368] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.202476664] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.214379 1.372013 1.205542]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.202536318] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.214379 1.372013 1.205542]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.237197900] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.303386420] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.304674961] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.226809 1.390605 1.178695]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.304770273] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.226809 1.390605 1.178695]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.337192225] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.402067065] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.402345993] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.232786 1.401315 1.163254]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.402406134] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.232786 1.401315 1.163254]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.437353007] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.502066507] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.502305067] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.246762 1.418869 1.101832]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.502409587] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.246762 1.418869 1.101832]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.537227191] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.603728830] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.603957573] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.256468 1.426123 1.069608]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.604026589] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.256468 1.426123 1.069608]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.637259233] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.701844609] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.702049148] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.286178 1.447024 1.004730]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.702116946] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.286178 1.447024 1.004730]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.737212403] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.802034145] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.802263486] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.302242 1.454894 0.968862]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.802336112] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.302242 1.454894 0.968862]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.837223268] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.902352794] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.902563281] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.336191 1.476160 0.904464]
+[rf2o_laser_odometry_node-5] [INFO] [1796106951.902622437] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.336191 1.476160 0.904464]
+[rf2o_laser_odometry_node-5] [WARN] [1796106951.937174685] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.003285097] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.003529100] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.352758 1.486976 0.876339]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.003603913] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.352758 1.486976 0.876339]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.037195775] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106952.064248311] [slam_toolbox]: Message Filter dropping message: frame 'laser_frame' at time 10.128 for reason 'discarding message because the queue is full'
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.103291043] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.103526630] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.387025 1.509017 0.831025]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.103602028] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.387025 1.509017 0.831025]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.137190446] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.203874283] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.204109253] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.404442 1.521269 0.813044]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.204344691] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.404442 1.521269 0.813044]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.237206271] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.301243624] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.301460936] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.434928 1.546697 0.785441]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.301523275] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.434928 1.546697 0.785441]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.337130441] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.402559361] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.402804945] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.452261 1.558873 0.773677]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.402875462] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.452261 1.558873 0.773677]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.437202046] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.506055869] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.506300745] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.465508 1.569328 0.763313]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.506366819] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.465508 1.569328 0.763313]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.537192934] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.604920814] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.605176617] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.487290 1.586665 0.749999]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.605262754] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.487290 1.586665 0.749999]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.637242190] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.702627347] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.702838534] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.494581 1.592414 0.743540]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.702893778] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.494581 1.592414 0.743540]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.737197802] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.802183644] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.802396264] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.512827 1.606262 0.732104]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.802457472] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.512827 1.606262 0.732104]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.837196484] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.904486411] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.904717899] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.517817 1.610650 0.728275]
+[rf2o_laser_odometry_node-5] [INFO] [1796106952.904784816] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.517817 1.610650 0.728275]
+[rf2o_laser_odometry_node-5] [WARN] [1796106952.937181580] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.002048428] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.002263012] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522672 1.615832 0.726175]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.002320876] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522672 1.615832 0.726175]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.037196038] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.102617341] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.102862562] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.523954 1.616045 0.724074]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.102933685] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.523954 1.616045 0.724074]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.137189816] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.204982877] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.205246968] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.523720 1.614093 0.720570]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.205319495] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.523720 1.614093 0.720570]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.237142102] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.302458747] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.302828105] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.524098 1.613846 0.720225]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.302911475] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.524098 1.613846 0.720225]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.337189368] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.407438519] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.407747089] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.523865 1.616301 0.723482]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.407802221] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.523865 1.616301 0.723482]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.437203890] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.506851336] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.507154550] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522276 1.615755 0.721017]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.507221866] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522276 1.615755 0.721017]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.537245543] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.609909431] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.610165439] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522745 1.614804 0.720040]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.610229769] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522745 1.614804 0.720040]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.637206425] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.702745979] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.702974955] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522048 1.612444 0.720040]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.703040568] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522048 1.612444 0.720040]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.737221838] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.808094837] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.809049805] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522551 1.613256 0.719695]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.809174764] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522551 1.613256 0.719695]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.837251609] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.906473814] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.906714438] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522590 1.614412 0.720541]
+[rf2o_laser_odometry_node-5] [INFO] [1796106953.906782152] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522590 1.614412 0.720541]
+[rf2o_laser_odometry_node-5] [WARN] [1796106953.937251462] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.008483334] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.008746325] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.522817 1.613587 0.723388]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.008825419] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.522817 1.613587 0.723388]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.037227859] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.103469347] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.103741549] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.523081 1.616344 0.729338]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.103817098] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.523081 1.616344 0.729338]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.137199339] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.204292323] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.204509007] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.524477 1.617664 0.735934]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.204570868] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.524477 1.617664 0.735934]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.237271982] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.305593290] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.305877270] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.536231 1.634116 0.762061]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.305957362] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.536231 1.634116 0.762061]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.337182596] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.411884103] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.412144336] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.542485 1.644797 0.775816]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.412216671] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.542485 1.644797 0.775816]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.437229040] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.512484303] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.512731017] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.563023 1.676465 0.806683]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.512808743] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.563023 1.676465 0.806683]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.542366268] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.589530907] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106954.701590779] [slam_toolbox]: Message Filter dropping message: frame 'laser_frame' at time 12.644 for reason 'discarding message because the queue is full'
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.704070783] [CLaserOdometry2D]: execution time (ms): 100.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.704415728] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.571898 1.694214 0.824770]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.704496336] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.571898 1.694214 0.824770]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.723131677] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.723376518] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.579532 1.714646 0.847831]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.723442168] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.579532 1.714646 0.847831]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.764146985] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.764426157] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.589630 1.732744 0.871294]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.764516328] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.589630 1.732744 0.871294]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.787219446] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.863066167] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.864437934] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.595857 1.750385 0.896298]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.864533672] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.595857 1.750385 0.896298]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.887257280] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.956020003] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.956308499] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.614117 1.783471 0.924094]
+[rf2o_laser_odometry_node-5] [INFO] [1796106954.956391624] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.614117 1.783471 0.924094]
+[rf2o_laser_odometry_node-5] [WARN] [1796106954.987233298] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.070575664] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.070946050] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.622515 1.799602 0.923249]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.071020381] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.622515 1.799602 0.923249]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.087545917] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.158667814] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.160175811] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.646667 1.825843 0.911504]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.160263680] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.646667 1.825843 0.911504]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.188120593] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.270266532] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.270509752] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.661512 1.839469 0.897386]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.270574573] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.661512 1.839469 0.897386]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.287304613] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.358177030] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.358434859] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.694985 1.866441 0.864162]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.360559577] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.694985 1.866441 0.864162]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.387235902] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.466309267] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.466557703] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.710510 1.878463 0.848533]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.466640468] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.710510 1.878463 0.848533]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.487471156] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.589881997] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.590164127] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.741405 1.903392 0.822720]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.590249272] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.741405 1.903392 0.822720]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.591927248] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.699760310] [CLaserOdometry2D]: execution time (ms): 100.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.700123047] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.756420 1.916262 0.811468]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.703685567] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.756420 1.916262 0.811468]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.735567932] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.735897201] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.772910 1.929079 0.800441]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.735973618] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.772910 1.929079 0.800441]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.743728848] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.787247864] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.861276779] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.861539812] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.805647 1.954031 0.775983]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.861618110] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.805647 1.954031 0.775983]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.887238821] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.960605861] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.960894574] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.822541 1.968772 0.767761]
+[rf2o_laser_odometry_node-5] [INFO] [1796106955.960980571] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.822541 1.968772 0.767761]
+[rf2o_laser_odometry_node-5] [WARN] [1796106955.988017615] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.056851429] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.057084077] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.853264 1.993681 0.757880]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.057160120] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.853264 1.993681 0.757880]
+[rf2o_laser_odometry_node-5] [WARN] [1796106956.087375289] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.163323057] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.163611232] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.866130 2.005655 0.753854]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.163670873] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.866130 2.005655 0.753854]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.206484602] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.206736735] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.879568 2.017497 0.750333]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.206822880] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.879568 2.017497 0.750333]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.262281355] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.262530492] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.891234 2.026318 0.748828]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.262603839] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.891234 2.026318 0.748828]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.304408485] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.304635031] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.901939 2.035653 0.752641]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.304705426] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.901939 2.035653 0.752641]
+[rf2o_laser_odometry_node-5] [WARN] [1796106956.337280849] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.409901258] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.410218786] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.914593 2.049513 0.765276]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.410320850] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.914593 2.049513 0.765276]
+[rf2o_laser_odometry_node-5] [WARN] [1796106956.437260998] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [WARN] [1796106956.487400667] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.576119647] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.576384711] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.912283 2.048117 0.765621]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.576464656] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.912283 2.048117 0.765621]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [mission_modes-10]: sending signal 'SIGINT' to process[mission_modes-10]
+[INFO] [mission_evaluator-9]: sending signal 'SIGINT' to process[mission_evaluator-9]
+[INFO] [mecanum_controller-8]: sending signal 'SIGINT' to process[mecanum_controller-8]
+[INFO] [command_guard-7]: sending signal 'SIGINT' to process[command_guard-7]
+[INFO] [async_slam_toolbox_node-6]: sending signal 'SIGINT' to process[async_slam_toolbox_node-6]
+[INFO] [rf2o_laser_odometry_node-5]: sending signal 'SIGINT' to process[rf2o_laser_odometry_node-5]
+[INFO] [lidar_interface-4]: sending signal 'SIGINT' to process[lidar_interface-4]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.618291362] [CLaserOdometry2D]: execution time (ms): 0.000000
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.618792129] [CLaserOdometry2D]: Laser odom [x,y,yaw]=[0.909888 2.046115 0.768228]
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.618896105] [CLaserOdometry2D]: Robot-base odom [x,y,yaw]=[0.909888 2.046115 0.768228]
+[rf2o_laser_odometry_node-5] [WARN] [1796106956.637221736] [CLaserOdometry2DNode]: Waiting for laser_scans....
+[async_slam_toolbox_node-6] [INFO] [1796106956.678755278] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rf2o_laser_odometry_node-5] [INFO] [1796106956.684511498] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-3] [INFO] [1796106956.697351224] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 21619]
+[INFO] [async_slam_toolbox_node-6]: process has finished cleanly [pid 21625]
+[INFO] [rf2o_laser_odometry_node-5]: process has finished cleanly [pid 21623]
+[INFO] [mecanum_controller-8]: process has finished cleanly [pid 21629]
+[INFO] [lidar_interface-4]: process has finished cleanly [pid 21621]
+[INFO] [command_guard-7]: process has finished cleanly [pid 21627]
+[INFO] [mission_modes-10]: process has finished cleanly [pid 21633]
+[INFO] [mission_evaluator-9]: process has finished cleanly [pid 21631]
+[INFO] [gzserver-1]: process has finished cleanly [pid 21615]
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m

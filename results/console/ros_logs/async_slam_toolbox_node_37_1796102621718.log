@@ -1,0 +1,5 @@
+[INFO] [1796102621.753215283] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1796102621.800937983] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1796102621.801662388] [slam_toolbox]: CeresSolver: Using HuberLoss loss function.
+[INFO] [1796102621.801705695] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [1796102622.251710709] [rclcpp]: signal_handler(SIGINT/SIGTERM)

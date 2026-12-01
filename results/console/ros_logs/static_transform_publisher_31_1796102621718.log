@@ -1,0 +1,5 @@
+[INFO] [1796102621.762573676] [static_transform_publisher_LPEp5DtjqkWVRgiC]: Spinning until stopped - publishing transform
+translation: ('0.000000', '0.000000', '0.080000')
+rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+from 'base_link' to 'laser_frame'
+[INFO] [1796102622.256778845] [rclcpp]: signal_handler(SIGINT/SIGTERM)

@@ -1,0 +1,56 @@
+1796102621.5470660 [INFO] [launch]: All log files can be found below /home/kishore/mecanum_bot_navigation/results/console/ros_logs/2026-12-01-10-53-41-546424-kishore-HP-Laptop-15s-fq5xxx-23
+1796102621.5471747 [INFO] [launch]: Default logging verbosity is set to INFO
+1796102621.6992459 [INFO] [gzserver-1]: process started with pid [25]
+1796102621.6994753 [INFO] [gzclient-2]: process started with pid [27]
+1796102621.6995573 [INFO] [spawn_entity.py-3]: process started with pid [29]
+1796102621.6996193 [INFO] [static_transform_publisher-4]: process started with pid [31]
+1796102621.6996748 [INFO] [lidar_interface-5]: process started with pid [33]
+1796102621.6998205 [INFO] [rf2o_laser_odometry_node-6]: process started with pid [35]
+1796102621.6999805 [INFO] [async_slam_toolbox_node-7]: process started with pid [37]
+1796102621.7000916 [INFO] [command_guard-8]: process started with pid [39]
+1796102621.7001903 [INFO] [mecanum_controller-9]: process started with pid [41]
+1796102621.7002761 [INFO] [mission_evaluator-10]: process started with pid [43]
+1796102621.7003717 [INFO] [rviz2-11]: process started with pid [45]
+1796102621.7004762 [INFO] [mission_modes-12]: process started with pid [47]
+1796102621.7231534 [static_transform_publisher-4] getifaddrs: Operation not permitted
+1796102621.7232721 [static_transform_publisher-4] getifaddrs: Operation not permitted
+1796102621.7267451 [static_transform_publisher-4] getifaddrs: Operation not permitted
+1796102621.7273319 [static_transform_publisher-4] [37;1m2026-12-01 10:53:41.725 [31;1m[[37;1mTRANSPORT_UDP[31;1m Error] [37mError creating socket: Operation not permitted[34;1m -> Function [36minit[m
+1796102621.7273979 [static_transform_publisher-4] [37;1m2026-12-01 10:53:41.725 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUser transport failed to register.[34;1m -> Function [36mRTPSParticipantImpl[m
+1796102621.7630870 [rviz2-11] Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+1796102621.7635164 [static_transform_publisher-4] [INFO] [1796102621.762573676] [static_transform_publisher_LPEp5DtjqkWVRgiC]: Spinning until stopped - publishing transform
+1796102621.7636182 [static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.080000')
+1796102621.7636864 [static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1796102621.7637489 [static_transform_publisher-4] from 'base_link' to 'laser_frame'
+1796102621.7822347 [rviz2-11] qt.qpa.xcb: could not connect to display :0
+1796102621.7829320 [rviz2-11] qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+1796102621.7830994 [rviz2-11] This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+1796102621.7831824 [rviz2-11] 
+1796102621.7832568 [rviz2-11] Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, xcb.
+1796102621.7833228 [rviz2-11] 
+1796102621.9227054 [ERROR] [rviz2-11]: process has died [pid 45, exit code -6, cmd '/opt/ros/humble/lib/rviz2/rviz2 -d /home/kishore/mecanum_bot_navigation/install/mecanum_bot_navigation/share/mecanum_bot_navigation/config/mission.rviz --ros-args --params-file /tmp/launch_params_wlamwugr'].
+1796102622.1197994 [gzclient-2] Error opening log file: "/home/kishore/.gazebo/client-11345/gzclient.log"
+1796102622.1203909 [gzclient-2] Error opening log file: "/home/kishore/.gazebo/client-11345/default.log"
+1796102622.1208520 [gzclient-2] getifaddres: Operation not permitted
+1796102622.1212487 [gzclient-2] terminate called after throwing an instance of 'gazebo::common::Exception'
+1796102622.2410841 [ERROR] [gzclient-2]: process has died [pid 27, exit code -6, cmd 'gzclient'].
+1796102622.2415602 [ERROR] [gzserver-1]: process has died [pid 25, exit code 255, cmd 'gzserver --verbose /home/kishore/mecanum_bot_navigation/install/mecanum_bot_navigation/share/mecanum_bot_navigation/worlds/airmouse_practice.world -s libgazebo_ros_init.so -s libgazebo_ros_factory.so'].
+1796102622.2455783 [INFO] [mission_modes-12]: sending signal 'SIGINT' to process[mission_modes-12]
+1796102622.2467661 [INFO] [mission_evaluator-10]: sending signal 'SIGINT' to process[mission_evaluator-10]
+1796102622.2479422 [INFO] [mecanum_controller-9]: sending signal 'SIGINT' to process[mecanum_controller-9]
+1796102622.2494855 [INFO] [command_guard-8]: sending signal 'SIGINT' to process[command_guard-8]
+1796102622.2514434 [INFO] [async_slam_toolbox_node-7]: sending signal 'SIGINT' to process[async_slam_toolbox_node-7]
+1796102622.2532072 [INFO] [rf2o_laser_odometry_node-6]: sending signal 'SIGINT' to process[rf2o_laser_odometry_node-6]
+1796102622.2549202 [INFO] [lidar_interface-5]: sending signal 'SIGINT' to process[lidar_interface-5]
+1796102622.2564778 [INFO] [static_transform_publisher-4]: sending signal 'SIGINT' to process[static_transform_publisher-4]
+1796102622.2581491 [INFO] [spawn_entity.py-3]: sending signal 'SIGINT' to process[spawn_entity.py-3]
+1796102622.2616384 [static_transform_publisher-4] [INFO] [1796102622.256778845] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+1796102622.3365319 [ERROR] [spawn_entity.py-3]: process has died [pid 29, exit code -2, cmd '/opt/ros/humble/lib/gazebo_ros/spawn_entity.py -entity mecanum_bot -file /tmp/mecanum_pfhu7on6.sdf -x 1.0 -y 1.0 -z .08 --ros-args'].
+1796102622.3368936 [ERROR] [mission_modes-12]: process has died [pid 47, exit code -2, cmd '/home/kishore/mecanum_bot_navigation/install/mecanum_bot_navigation/lib/mecanum_bot_navigation/mission_modes --ros-args --params-file /tmp/launch_params_odtgnzr_ --params-file /home/kishore/mecanum_bot_navigation/install/mecanum_bot_navigation/share/mecanum_bot_navigation/config/mission.yaml --params-file /tmp/launch_params_mbxxnccr --params-file /tmp/launch_params_s3t6m62k'].
+1796102622.3700378 [INFO] [static_transform_publisher-4]: process has finished cleanly [pid 31]
+1796102622.3706532 [INFO] [async_slam_toolbox_node-7]: process has finished cleanly [pid 37]
+1796102622.3712494 [INFO] [rf2o_laser_odometry_node-6]: process has finished cleanly [pid 35]
+1796102622.4370565 [INFO] [mecanum_controller-9]: process has finished cleanly [pid 41]
+1796102622.4412599 [INFO] [lidar_interface-5]: process has finished cleanly [pid 33]
+1796102622.4420540 [INFO] [mission_evaluator-10]: process has finished cleanly [pid 43]
+1796102622.4432604 [INFO] [command_guard-8]: process has finished cleanly [pid 39]
