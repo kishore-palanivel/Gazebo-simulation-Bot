@@ -1,0 +1,19 @@
+# ROS 2 / colcon build artifacts
+/build/
+/install/
+/log/
+/.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Generated mission outputs and large simulator telemetry
+/results/console/
+*.db3
+*.mcap
+*.bag
+
+# Local-only captures, checkpoints and extracted tools
+/reports/live_*/**/telemetry/
+/reports/live_development/source_before_*.tar.gz
+/reports/live_development/visual_tools/
+/reports/live_development/rviz_verified_*.png

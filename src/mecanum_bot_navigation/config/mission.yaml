@@ -1,0 +1,34 @@
+autonomous_mission:
+  ros__parameters:
+    speed: 0.45
+    angular_speed: 0.7
+    acceleration: 0.6
+    robot_radius: 0.25
+    safety_margin: 0.1
+    # Bounded tight-space fallback: never below body radius + 5 cm.
+    minimum_safety_margin: 0.05
+    narrow_space_speed: 0.15
+    scan_cruise_speed: 0.30
+    total_mission_budget: 1680.0
+    return_speed_estimate: 0.15
+    return_docking_reserve: 60.0
+    return_time_reserve: 30.0
+    sensor_timeout: 2.0
+    startup_timeout: 90.0
+    stuck_timeout: 12.0
+    max_recoveries: 8
+    home_tolerance: 0.12
+    waypoint_tolerance: 0.04
+    frontier_min_cells: 4
+    frontier_completion_probe: true
+    completion_confirmations: 6
+    localization_failure_timeout: 8.0
+    readiness_settle_time: 1.0
+    tracking_margin: 0.08
+    recovery_margin: 0.03
+    recovery_speed: 0.1
+    lookahead: 0.65
+    goal_tolerance: 0.06
+    goal_replan_interval: 0.75
+    goal_replan_timeout: 6.0
+    tight_space_speed: 0.2

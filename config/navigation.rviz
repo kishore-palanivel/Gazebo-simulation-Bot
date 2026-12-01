@@ -1,0 +1,123 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Class: rviz_default_plugins/Map
+    Enabled: true
+    Name: Map
+    Topic:
+      Depth: 10
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+      Value: /map
+  - Class: rviz_default_plugins/LaserScan
+    Enabled: true
+    Name: Laser
+    Topic:
+      Depth: 10
+      Durability Policy: Volatile
+      Reliability Policy: Best Effort
+      Value: /scan
+  - Class: rviz_default_plugins/TF
+    Enabled: true
+    Name: TF
+  - Class: rviz_default_plugins/Path
+    Color: 0; 180; 255
+    Enabled: true
+    Line Style: Lines
+    Line Width: 0.04
+    Name: Exploration
+    Topic:
+      Depth: 10
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+      Value: /mission/exploration_trajectory
+  - Class: rviz_default_plugins/Path
+    Color: 80; 255; 100
+    Enabled: true
+    Line Style: Lines
+    Line Width: 0.035
+    Name: Committed route
+    Topic:
+      Depth: 10
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+      Value: /mission/planned_path
+  - Class: rviz_default_plugins/Path
+    Color: 255; 220; 0
+    Enabled: true
+    Line Style: Lines
+    Line Width: 0.04
+    Name: A star route
+    Topic:
+      Depth: 10
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+      Value: /mission/shortest_return_path
+  - Class: rviz_default_plugins/Path
+    Color: 220; 70; 255
+    Enabled: true
+    Line Style: Lines
+    Line Width: 0.04
+    Name: Return
+    Topic:
+      Depth: 10
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+      Value: /mission/return_trajectory
+  - Class: rviz_default_plugins/Marker
+    Enabled: true
+    Name: HOME
+    Topic:
+      Depth: 10
+      Durability Policy: Volatile
+      Reliability Policy: Reliable
+      Value: /mission/home
+  - Class: rviz_default_plugins/Marker
+    Enabled: true
+    Name: Frontiers
+    Topic:
+      Depth: 10
+      Durability Policy: Volatile
+      Reliability Policy: Reliable
+      Value: /mission/frontiers
+  - Class: rviz_default_plugins/Marker
+    Enabled: true
+    Name: Target
+    Topic:
+      Depth: 10
+      Durability Policy: Volatile
+      Reliability Policy: Reliable
+      Value: /mission/target
+  - Class: rviz_default_plugins/Marker
+    Enabled: true
+    Name: Robot footprint
+    Topic:
+      Depth: 10
+      Durability Policy: Volatile
+      Reliability Policy: Reliable
+      Value: /mission/robot
+  - Class: rviz_default_plugins/Marker
+    Name: Completed observations
+    Enabled: true
+    Topic:
+      Value: /mission/completed_observations
+      Depth: 10
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  Global Options:
+    Background Color: 25; 28; 34
+    Fixed Frame: map
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Top view
+      Scale: 65.0
+      Target Frame: base_link
+      X: 0.0
+      Y: 0.0
+Window Geometry:
+  Height: 850
+  Width: 1200

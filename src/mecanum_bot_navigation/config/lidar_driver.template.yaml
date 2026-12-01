@@ -1,0 +1,5 @@
+# Populate ONLY after the actual driver's parameter schema is verified.
+# The selected ROS 2 driver must publish sensor_msgs/msg/LaserScan in laser_frame.
+# Remap its output to /scan_raw; lidar_interface alone publishes filtered /scan.
+/**:
+  ros__parameters: {}

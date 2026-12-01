@@ -1,0 +1,4 @@
+from setuptools import setup, find_packages
+from glob import glob
+p='mecanum_bot_navigation'
+setup(name=p,version='0.2.0',packages=find_packages(),data_files=[('share/ament_index/resource_index/packages',['resource/'+p]),('share/'+p,['package.xml'])]+[('share/'+p+'/'+d,glob(d+'/*')) for d in ['launch','config','worlds']],install_requires=['setuptools','numpy','scipy'],zip_safe=True,tests_require=['pytest'],maintainer='Robot developer',maintainer_email='robot@example.com',description='Independent LiDAR mecanum navigation',license='MIT',entry_points={'console_scripts':[name+' = '+p+'.'+module+':main' for name,module in [('autonomous_mission','autonomous_mission'),('mission_evaluator','evaluation'),('command_guard','command_guard'),('lidar_interface','lidar_node'),('mecanum_controller','controller_node'),('wheel_odometry','wheel_odometry'),('mission_modes','mission_modes')]]})

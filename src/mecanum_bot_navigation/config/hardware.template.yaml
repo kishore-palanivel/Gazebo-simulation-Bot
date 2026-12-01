@@ -1,0 +1,40 @@
+hardware_enabled: false
+hardware_verified: false
+lidar:
+  baud: null
+  blind_sectors: null
+  driver_executable: null
+  driver_package: null
+  maximum_range: null
+  minimum_range: null
+  mount_xyz_rpy: null
+  port: null
+motor:
+  backend: null
+  baud: null
+  encoders: null
+  gear_ratio: null
+  interface: null
+  pid: null
+  port: null
+  ticks_per_revolution: null
+  watchdog_seconds: null
+motor_approval: false
+robot:
+  length: null
+  max_rpm: null
+  polarity: null
+  roller_arrangement: null
+  track_width: null
+  wheel_order:
+  - FL
+  - FR
+  - RL
+  - RR
+  wheel_radius: null
+  wheelbase: null
+  width: null
+safety:
+  braking_distance_verified: false
+  physical_estop_verified: false
+  scan_plane_hazards_mitigated: false

@@ -1,0 +1,16 @@
+{
+  "acceptance_passed": true,
+  "completed": 20,
+  "passed": 20,
+  "distinct_layouts_passed": 10,
+  "total_collisions": 0,
+  "minimum_coverage_percent": 100.0,
+  "maximum_home_error_m": 0.03446348593255865,
+  "audited_plans": 848,
+  "all_plans_optimal_and_safe": true,
+  "recovery_entries": 165,
+  "recovery_clears": 165,
+  "stuck_events": 0,
+  "unrecovered_stuck_events": 0,
+  "critical_runtime_errors": 0
+}

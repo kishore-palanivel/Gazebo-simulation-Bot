@@ -1,0 +1,32 @@
+{
+  "name": "acceptance_seed_505",
+  "official_replica": false,
+  "source": "https://www.nidar.org.in/NIDAR-26-27-Rulebook-Ver_2_2.pdf",
+  "seed": 505,
+  "cells": 3,
+  "room_clear_width_m": 2.0,
+  "door_clear_width_m": 1.0,
+  "vertical_clearance_m": 2.44,
+  "wall_thickness_m": 0.1,
+  "launch_size_m": 0.6096,
+  "physical_extent_m": 6.4,
+  "loops_requested": 2,
+  "spawn": [
+    1.0,
+    1.0,
+    0.5
+  ],
+  "entry_world_xy": [
+    1.05,
+    1.05
+  ],
+  "exit_world_xy": [
+    1.05,
+    1.05
+  ],
+  "survivor_world_xy": [],
+  "arena_size_xy": [
+    6.300000000000001,
+    6.300000000000001
+  ]
+}

@@ -1,0 +1,6 @@
+Starting >>> rf2o_laser_odometry
+Finished <<< rf2o_laser_odometry [0.10s]
+Starting >>> mecanum_bot_navigation
+Finished <<< mecanum_bot_navigation [0.80s]
+
+Summary: 2 packages finished [1.28s]

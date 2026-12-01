@@ -1,0 +1,19 @@
+# Simulation fixture dimensions only; NOT measurements of your robot.
+footprint_length: 0.35
+footprint_width: 0.35
+max_rpm: 120.0
+maximum_range: 12.0
+minimum_range: 0.12
+mount_x: 0.0
+mount_y: 0.0
+mount_yaw: 0.0
+mount_z: 0.08
+polarity:
+- 1
+- 1
+- 1
+- 1
+simulation_only: true
+track_width: 0.25
+wheel_radius: 0.05
+wheelbase: 0.25

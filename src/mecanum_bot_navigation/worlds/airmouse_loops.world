@@ -1,0 +1,864 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.7">
+  <world name="nidar_airmouse_maze">
+    <physics name="default_physics" type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_update_rate>250</real_time_update_rate>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <gravity>0 0 -9.8</gravity>
+    <model name="nidar_maze">
+      <static>true</static>
+      <link name="wall_0">
+        <pose>1.05 0.0 1.22 0 0 0.0</pose>
+        <collision name="wall_0_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_0_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_1">
+        <pose>0.0 1.05 1.22 0 0 0.0</pose>
+        <collision name="wall_1_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_1_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_2">
+        <pose>3.1500000000000004 0.0 1.22 0 0 0.0</pose>
+        <collision name="wall_2_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_2_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_3">
+        <pose>2.1000000000000005 1.05 1.22 0 0 0.0</pose>
+        <collision name="wall_3_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_3_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_4">
+        <pose>5.25 0.0 1.22 0 0 0.0</pose>
+        <collision name="wall_4_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_4_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_5">
+        <pose>7.3500000000000005 0.0 1.22 0 0 0.0</pose>
+        <collision name="wall_5_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_5_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_6">
+        <pose>9.450000000000001 0.0 1.22 0 0 0.0</pose>
+        <collision name="wall_6_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_6_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_7">
+        <pose>11.55 0.0 1.22 0 0 0.0</pose>
+        <collision name="wall_7_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_7_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_8">
+        <pose>10.5 1.05 1.22 0 0 0.0</pose>
+        <collision name="wall_8_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_8_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_9">
+        <pose>12.600000000000001 1.05 1.22 0 0 0.0</pose>
+        <collision name="wall_9_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_9_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_10">
+        <pose>0.0 3.1500000000000004 1.22 0 0 0.0</pose>
+        <collision name="wall_10_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_10_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_11">
+        <pose>2.1000000000000005 3.1500000000000004 1.22 0 0 0.0</pose>
+        <collision name="wall_11_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_11_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_12">
+        <pose>6.300000000000001 3.1500000000000004 1.22 0 0 0.0</pose>
+        <collision name="wall_12_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_12_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_13">
+        <pose>10.5 3.1500000000000004 1.22 0 0 0.0</pose>
+        <collision name="wall_13_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_13_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_14">
+        <pose>12.600000000000001 3.1500000000000004 1.22 0 0 0.0</pose>
+        <collision name="wall_14_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_14_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_15">
+        <pose>0.0 5.25 1.22 0 0 0.0</pose>
+        <collision name="wall_15_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_15_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_16">
+        <pose>4.2 5.25 1.22 0 0 0.0</pose>
+        <collision name="wall_16_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_16_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_17">
+        <pose>8.4 5.25 1.22 0 0 0.0</pose>
+        <collision name="wall_17_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_17_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_18">
+        <pose>12.600000000000001 5.25 1.22 0 0 0.0</pose>
+        <collision name="wall_18_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_18_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_19">
+        <pose>1.05 6.300000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_19_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_19_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_20">
+        <pose>0.0 7.3500000000000005 1.22 0 0 0.0</pose>
+        <collision name="wall_20_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_20_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_21">
+        <pose>5.25 6.300000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_21_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_21_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_22">
+        <pose>4.2 7.3500000000000005 1.22 0 0 0.0</pose>
+        <collision name="wall_22_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_22_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_23">
+        <pose>7.3500000000000005 6.300000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_23_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_23_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_24">
+        <pose>8.4 7.3500000000000005 1.22 0 0 0.0</pose>
+        <collision name="wall_24_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_24_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_25">
+        <pose>12.600000000000001 7.3500000000000005 1.22 0 0 0.0</pose>
+        <collision name="wall_25_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_25_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_26">
+        <pose>0.0 9.450000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_26_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_26_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_27">
+        <pose>9.450000000000001 8.4 1.22 0 0 0.0</pose>
+        <collision name="wall_27_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_27_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_28">
+        <pose>8.4 9.450000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_28_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_28_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_29">
+        <pose>12.600000000000001 9.450000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_29_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_29_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_30">
+        <pose>1.05 12.600000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_30_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_30_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_31">
+        <pose>0.0 11.55 1.22 0 0 0.0</pose>
+        <collision name="wall_31_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_31_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_32">
+        <pose>3.1500000000000004 10.5 1.22 0 0 0.0</pose>
+        <collision name="wall_32_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_32_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_33">
+        <pose>3.1500000000000004 12.600000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_33_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_33_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_34">
+        <pose>5.25 12.600000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_34_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_34_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_35">
+        <pose>7.3500000000000005 12.600000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_35_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_35_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_36">
+        <pose>9.450000000000001 12.600000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_36_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_36_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_37">
+        <pose>11.55 12.600000000000001 1.22 0 0 0.0</pose>
+        <collision name="wall_37_collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_37_visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="wall_38">
+        <pose>12.600000000000001 11.55 1.22 0 0 0.0</pose>
+        <collision name="wall_38_collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="wall_38_visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 2.44</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+      <link name="ceiling_net">
+        <pose>6.300000000000001 6.300000000000001 2.44 0 0 0</pose>
+        <visual name="ceiling_net_visual">
+          <geometry>
+            <box>
+              <size>12.600000000000001 12.600000000000001 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 0.3</ambient>
+            <diffuse>0.2 0.2 0.2 0.3</diffuse>
+          </material>
+        </visual>
+      </link>
+    <link name="doorpost_0"><pose>0.2250000000000001 2.1 1.22 0 0 0.0</pose><collision name="doorpost_0_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_0_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_1"><pose>1.875 2.1 1.22 0 0 0.0</pose><collision name="doorpost_1_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_1_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_2"><pose>2.325 2.1 1.22 0 0 0.0</pose><collision name="doorpost_2_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_2_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_3"><pose>3.9750000000000005 2.1 1.22 0 0 0.0</pose><collision name="doorpost_3_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_3_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_4"><pose>4.2 0.2250000000000001 1.22 0 0 0.0</pose><collision name="doorpost_4_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_4_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_5"><pose>4.2 1.875 1.22 0 0 0.0</pose><collision name="doorpost_5_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_5_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_6"><pose>4.425 2.1 1.22 0 0 0.0</pose><collision name="doorpost_6_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_6_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_7"><pose>6.075 2.1 1.22 0 0 0.0</pose><collision name="doorpost_7_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_7_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_8"><pose>6.300000000000001 0.2250000000000001 1.22 0 0 0.0</pose><collision name="doorpost_8_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_8_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_9"><pose>6.300000000000001 1.875 1.22 0 0 0.0</pose><collision name="doorpost_9_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_9_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_10"><pose>6.525 2.1 1.22 0 0 0.0</pose><collision name="doorpost_10_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_10_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_11"><pose>8.175 2.1 1.22 0 0 0.0</pose><collision name="doorpost_11_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_11_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_12"><pose>8.4 0.2250000000000001 1.22 0 0 0.0</pose><collision name="doorpost_12_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_12_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_13"><pose>8.4 1.875 1.22 0 0 0.0</pose><collision name="doorpost_13_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_13_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_14"><pose>8.625000000000002 2.1 1.22 0 0 0.0</pose><collision name="doorpost_14_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_14_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_15"><pose>10.275 2.1 1.22 0 0 0.0</pose><collision name="doorpost_15_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_15_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_16"><pose>10.725000000000001 2.1 1.22 0 0 0.0</pose><collision name="doorpost_16_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_16_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_17"><pose>12.375 2.1 1.22 0 0 0.0</pose><collision name="doorpost_17_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_17_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_18"><pose>0.2250000000000001 4.2 1.22 0 0 0.0</pose><collision name="doorpost_18_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_18_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_19"><pose>1.875 4.2 1.22 0 0 0.0</pose><collision name="doorpost_19_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_19_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_20"><pose>2.325 4.2 1.22 0 0 0.0</pose><collision name="doorpost_20_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_20_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_21"><pose>3.9750000000000005 4.2 1.22 0 0 0.0</pose><collision name="doorpost_21_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_21_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_22"><pose>4.2 2.325 1.22 0 0 0.0</pose><collision name="doorpost_22_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_22_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_23"><pose>4.2 3.9750000000000005 1.22 0 0 0.0</pose><collision name="doorpost_23_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_23_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_24"><pose>4.425 4.2 1.22 0 0 0.0</pose><collision name="doorpost_24_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_24_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_25"><pose>6.075 4.2 1.22 0 0 0.0</pose><collision name="doorpost_25_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_25_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_26"><pose>6.525 4.2 1.22 0 0 0.0</pose><collision name="doorpost_26_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_26_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_27"><pose>8.175 4.2 1.22 0 0 0.0</pose><collision name="doorpost_27_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_27_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_28"><pose>8.4 2.325 1.22 0 0 0.0</pose><collision name="doorpost_28_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_28_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_29"><pose>8.4 3.9750000000000005 1.22 0 0 0.0</pose><collision name="doorpost_29_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_29_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_30"><pose>8.625000000000002 4.2 1.22 0 0 0.0</pose><collision name="doorpost_30_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_30_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_31"><pose>10.275 4.2 1.22 0 0 0.0</pose><collision name="doorpost_31_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_31_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_32"><pose>10.725000000000001 4.2 1.22 0 0 0.0</pose><collision name="doorpost_32_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_32_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_33"><pose>12.375 4.2 1.22 0 0 0.0</pose><collision name="doorpost_33_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_33_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_34"><pose>2.1 4.425 1.22 0 0 0.0</pose><collision name="doorpost_34_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_34_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_35"><pose>2.1 6.075 1.22 0 0 0.0</pose><collision name="doorpost_35_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_35_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_36"><pose>2.325 6.300000000000001 1.22 0 0 0.0</pose><collision name="doorpost_36_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_36_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_37"><pose>3.9750000000000005 6.300000000000001 1.22 0 0 0.0</pose><collision name="doorpost_37_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_37_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_38"><pose>6.300000000000001 4.425 1.22 0 0 0.0</pose><collision name="doorpost_38_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_38_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_39"><pose>6.300000000000001 6.075 1.22 0 0 0.0</pose><collision name="doorpost_39_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_39_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_40"><pose>8.625000000000002 6.300000000000001 1.22 0 0 0.0</pose><collision name="doorpost_40_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_40_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_41"><pose>10.275 6.300000000000001 1.22 0 0 0.0</pose><collision name="doorpost_41_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_41_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_42"><pose>10.5 4.425 1.22 0 0 0.0</pose><collision name="doorpost_42_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_42_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_43"><pose>10.5 6.075 1.22 0 0 0.0</pose><collision name="doorpost_43_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_43_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_44"><pose>10.725000000000001 6.300000000000001 1.22 0 0 0.0</pose><collision name="doorpost_44_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_44_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_45"><pose>12.375 6.300000000000001 1.22 0 0 0.0</pose><collision name="doorpost_45_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_45_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_46"><pose>0.2250000000000001 8.4 1.22 0 0 0.0</pose><collision name="doorpost_46_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_46_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_47"><pose>1.875 8.4 1.22 0 0 0.0</pose><collision name="doorpost_47_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_47_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_48"><pose>2.1 6.525 1.22 0 0 0.0</pose><collision name="doorpost_48_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_48_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_49"><pose>2.1 8.175 1.22 0 0 0.0</pose><collision name="doorpost_49_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_49_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_50"><pose>2.325 8.4 1.22 0 0 0.0</pose><collision name="doorpost_50_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_50_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_51"><pose>3.9750000000000005 8.4 1.22 0 0 0.0</pose><collision name="doorpost_51_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_51_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_52"><pose>4.425 8.4 1.22 0 0 0.0</pose><collision name="doorpost_52_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_52_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_53"><pose>6.075 8.4 1.22 0 0 0.0</pose><collision name="doorpost_53_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_53_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_54"><pose>6.300000000000001 6.525 1.22 0 0 0.0</pose><collision name="doorpost_54_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_54_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_55"><pose>6.300000000000001 8.175 1.22 0 0 0.0</pose><collision name="doorpost_55_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_55_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_56"><pose>6.525 8.4 1.22 0 0 0.0</pose><collision name="doorpost_56_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_56_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_57"><pose>8.175 8.4 1.22 0 0 0.0</pose><collision name="doorpost_57_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_57_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_58"><pose>10.5 6.525 1.22 0 0 0.0</pose><collision name="doorpost_58_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_58_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_59"><pose>10.5 8.175 1.22 0 0 0.0</pose><collision name="doorpost_59_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_59_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_60"><pose>10.725000000000001 8.4 1.22 0 0 0.0</pose><collision name="doorpost_60_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_60_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_61"><pose>12.375 8.4 1.22 0 0 0.0</pose><collision name="doorpost_61_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_61_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_62"><pose>0.2250000000000001 10.5 1.22 0 0 0.0</pose><collision name="doorpost_62_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_62_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_63"><pose>1.875 10.5 1.22 0 0 0.0</pose><collision name="doorpost_63_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_63_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_64"><pose>2.1 8.625000000000002 1.22 0 0 0.0</pose><collision name="doorpost_64_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_64_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_65"><pose>2.1 10.275 1.22 0 0 0.0</pose><collision name="doorpost_65_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_65_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_66"><pose>4.2 8.625000000000002 1.22 0 0 0.0</pose><collision name="doorpost_66_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_66_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_67"><pose>4.2 10.275 1.22 0 0 0.0</pose><collision name="doorpost_67_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_67_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_68"><pose>4.425 10.5 1.22 0 0 0.0</pose><collision name="doorpost_68_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_68_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_69"><pose>6.075 10.5 1.22 0 0 0.0</pose><collision name="doorpost_69_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_69_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_70"><pose>6.300000000000001 8.625000000000002 1.22 0 0 0.0</pose><collision name="doorpost_70_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_70_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_71"><pose>6.300000000000001 10.275 1.22 0 0 0.0</pose><collision name="doorpost_71_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_71_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_72"><pose>6.525 10.5 1.22 0 0 0.0</pose><collision name="doorpost_72_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_72_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_73"><pose>8.175 10.5 1.22 0 0 0.0</pose><collision name="doorpost_73_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_73_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_74"><pose>8.625000000000002 10.5 1.22 0 0 0.0</pose><collision name="doorpost_74_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_74_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_75"><pose>10.275 10.5 1.22 0 0 0.0</pose><collision name="doorpost_75_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_75_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_76"><pose>10.5 8.625000000000002 1.22 0 0 0.0</pose><collision name="doorpost_76_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_76_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_77"><pose>10.5 10.275 1.22 0 0 0.0</pose><collision name="doorpost_77_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_77_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_78"><pose>10.725000000000001 10.5 1.22 0 0 0.0</pose><collision name="doorpost_78_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_78_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_79"><pose>12.375 10.5 1.22 0 0 0.0</pose><collision name="doorpost_79_collision"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry></collision><visual name="doorpost_79_visual"><geometry><box><size>0.45000000000000007 0.1 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_80"><pose>2.1 10.725000000000001 1.22 0 0 0.0</pose><collision name="doorpost_80_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_80_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_81"><pose>2.1 12.375 1.22 0 0 0.0</pose><collision name="doorpost_81_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_81_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_82"><pose>4.2 10.725000000000001 1.22 0 0 0.0</pose><collision name="doorpost_82_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_82_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_83"><pose>4.2 12.375 1.22 0 0 0.0</pose><collision name="doorpost_83_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_83_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_84"><pose>6.300000000000001 10.725000000000001 1.22 0 0 0.0</pose><collision name="doorpost_84_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_84_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_85"><pose>6.300000000000001 12.375 1.22 0 0 0.0</pose><collision name="doorpost_85_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_85_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_86"><pose>8.4 10.725000000000001 1.22 0 0 0.0</pose><collision name="doorpost_86_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_86_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_87"><pose>8.4 12.375 1.22 0 0 0.0</pose><collision name="doorpost_87_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_87_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_88"><pose>10.5 10.725000000000001 1.22 0 0 0.0</pose><collision name="doorpost_88_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_88_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link><link name="doorpost_89"><pose>10.5 12.375 1.22 0 0 0.0</pose><collision name="doorpost_89_collision"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry></collision><visual name="doorpost_89_visual"><geometry><box><size>0.1 0.45000000000000007 2.44</size></box></geometry><material><ambient>0.18 0.36 0.48 1</ambient><diffuse>0.18 0.36 0.48 1</diffuse></material></visual></link></model>
+    <model name="entry_exit_marker">
+      <static>true</static>
+      <link name="entry_exit_marker_link">
+        <pose>1.05 1.05 0.01 0 0 0</pose>
+        <visual name="entry_exit_marker_visual">
+          <geometry>
+            <box>
+              <size>1.8900000000000001 1.8900000000000001 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.1 0.8 0.1 1</ambient>
+            <diffuse>0.1 0.8 0.1 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  <model name="practice_floor"><static>true</static><link name="floor"><pose>6.300000000000001 6.300000000000001 -0.06 0 0 0.0</pose><collision name="floor_collision"><geometry><box><size>12.8 12.8 0.1</size></box></geometry></collision><visual name="floor_visual"><geometry><box><size>12.8 12.8 0.1</size></box></geometry><material><ambient>0.12 0.15 0.19 1</ambient><diffuse>0.12 0.15 0.19 1</diffuse></material></visual></link></model><light name="arena_light" type="directional"><pose>0 0 8 0 0 0</pose><diffuse>0.9 0.9 0.9 1</diffuse><direction>-0.3 -0.2 -1</direction><cast_shadows>true</cast_shadows></light><scene><ambient>.55 .55 .55 1</ambient></scene><model name="launch_pad"><static>true</static><link name="pad"><pose>1 1 0.025 0 0 0</pose><visual name="launch_square"><geometry><box><size>.6096 .6096 .015</size></box></geometry><material><ambient>.1 1 .3 1</ambient><diffuse>.1 1 .3 1</diffuse></material></visual></link></model><gui><camera name="overview"><pose>6.300000000000001 -7.5600000000000005 14.49 0 0.85 1.5708</pose></camera></gui></world>
+</sdf>
