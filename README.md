@@ -47,7 +47,7 @@ mecanum_bot_navigation/
   tools/ maze_gen/ docs/ reports/ results/
 ```
 
-Canonical source is under `src/`; top-level responsibility directories link to its modules rather than maintaining duplicate implementations. Reports contain machine-readable JSON, JUnit XML, logs, CSV, a performance plot, and SHA-256 preservation evidence. Maps and trajectories are saved per mission under `results/<timestamp>/`; fixture trajectories are in `reports/offline/*.json`.
+Canonical source is under `src/`; top-level responsibility directories link to its modules rather than maintaining duplicate implementations. The published evidence includes machine-readable JSON, CSV, logs and performance plots. Maps and trajectories are saved per mission under `results/<timestamp>/`; fixture trajectories are in `reports/offline/*.json`.
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD/src/mecanum_bot_navigation:$PYTHONPATH" \
